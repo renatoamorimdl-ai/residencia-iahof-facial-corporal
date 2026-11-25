@@ -2,7 +2,7 @@
   'use strict';
 
   // ===== Configuração do WhatsApp =====
-  var WA_NUMBER = '5581991728950'; // (81) 99172-8950
+  var WA_NUMBER = '5581991833679'; // (81) 99183-3679
   // Identificador fixo desta LP nos eventos do Pixel (usado nas conversões personalizadas)
   var PIXEL_TAG = { content_name: 'Residencia IAHOF', content_category: 'residencia-facial-corporal' };
   function px(extra) { var o = {}; for (var k in PIXEL_TAG) o[k] = PIXEL_TAG[k]; for (var j in extra) o[j] = extra[j]; return o; }
